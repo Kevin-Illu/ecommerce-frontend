@@ -13,7 +13,7 @@ import { BagService } from 'src/app/services/bag/bag.service';
   imports: [NgFor, NgIf, RouterModule],
 })
 export class ProductsPage implements OnInit {
-  public productsList: Products | undefined = [];
+  public productsList: Products | undefined = undefined;
   public results: number | undefined = 0;
   public uiText = {
     addToBagBtn: {

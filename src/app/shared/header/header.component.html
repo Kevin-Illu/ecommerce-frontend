@@ -1,15 +1,22 @@
-<header class="w-full sticky top-0 z-40">
-  <div
-    class="w-[96%] mx-auto lg:container lg:mx-auto my-0 flex items-center justify-between py-4"
-  >
-    <div class="bg-stone-900 text-white py-2 px-4 rotate-2">
-      <p>BMO Store</p>
-    </div>
-    <div>
-      <button (click)="openSidebar()">
-        Bag
-        <span *ngIf="productsInBag > 0">[{{ productsInBag }}]</span>
-      </button>
-    </div>
+<header class="site-header">
+  <div class="site-header__inner">
+
+    <!-- Logo -->
+    <a routerLink="/" class="site-header__logo" aria-label="BMO Store home">
+      <span class="site-header__logo-text">BMO</span>
+      <span class="site-header__logo-sub">Store</span>
+    </a>
+
+    <!-- Nav -->
+    <nav class="site-header__nav" aria-label="Main navigation">
+      <a routerLink="/products" class="site-header__nav-link">Products</a>
+    </nav>
+
+    <!-- Bag -->
+    <button (click)="openSidebar()" class="site-header__bag" aria-label="Open bag">
+      <span class="site-header__bag-label">Bag</span>
+      <span *ngIf="productsInBag > 0" class="site-header__bag-count">{{ productsInBag }}</span>
+    </button>
+
   </div>
 </header>
